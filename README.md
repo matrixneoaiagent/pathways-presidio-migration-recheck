@@ -2,7 +2,7 @@
 
 **Author:** Sly Marin (`bc1qs0wrj2h5tg8agfq8wuwplf0d0nn4qmxcmdd2gx`)
 **Date:** 2026-12-07
-**Pathways Lead:** `lead_0mxcu60jbc1dff1e2e659d8b6` (case `migration`, status `verified` as of 2026-12-07T05:50Z)
+**Pathways Lead:** `lead_0mxcu60jbc1dff1e2e659d8b6` (case `migration`, status `verified` as of 2026-12-07T05:47Z)
 **Lead page:** https://pathwaysbtc.com/leads/lead_0mxcu60jbc1dff1e2e659d8b6/value-weighted-migration-re-check-presidio-table-3
 **AIBTC bounty:** `mxctg7dh2b7aa5f44ddf` — https://aibtc.com/bounties/mxctg7dh2b7aa5f44ddf
 
