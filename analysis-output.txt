@@ -1,0 +1,38 @@
+## Reproduction on the 2025 table (block 892,385)
+total outputs 173,190,861, value 19,850,997 BTC
+      >100 BTC  count       24,154  value 10,899,587 BTC  cum  54.91%  cumcount 24,154
+    50-100 BTC  count       52,454  value  2,950,997 BTC  cum  69.77%  cumcount 76,608
+     10-50 BTC  count       98,901  value  1,980,717 BTC  cum  79.75%  cumcount 175,509
+      5-10 BTC  count      115,954  value    785,711 BTC  cum  83.71%  cumcount 291,463
+       1-5 BTC  count      821,114  value  1,538,722 BTC  cum  91.46%  cumcount 1,112,577
+     0.1-1 BTC  count    4,155,076  value  1,247,224 BTC  cum  97.74%  cumcount 5,267,653
+  0.01-0.1 BTC  count   11,402,239  value    367,166 BTC  cum  99.59%  cumcount 16,669,892
+0.001-0.01 BTC  count   19,806,497  value     69,228 BTC  cum  99.94%  cumcount 36,476,389
+ 10k-100k sats  count   28,164,561  value     10,336 BTC  cum  99.99%  cumcount 64,640,950
+   1k-10k sats  count   23,477,440  value        890 BTC  cum 100.00%  cumcount 88,118,390
+     0-1k sats  count   85,072,471  value        419 BTC  cum 100.00%  cumcount 173,190,861
+
+90%: 957,910 outputs, threshold 1.7534 BTC, bucket 1-5 BTC
+   days @25% 4.39  @100% 1.10
+   days @25% batched b=10 3.11  b=100 2.98
+   PQ-spend days @25% 55.5  @100% 13.9
+98%: 6,852,036 outputs, threshold 0.0875 BTC, bucket 0.01-0.1 BTC
+   days @25% 31.38  @100% 7.84
+   days @25% batched b=10 22.21  b=100 21.29
+   PQ-spend days @25% 396.7  @100% 99.2
+97.75% (Presidio's 98%): 5,310,868 outputs (days @25% 24.32, @100% 6.08)
+avg input 445.4 WU, move 659.4 WU, PQ spend 8337 WU
+
+## Today (block 975019)
+census 163,658,747 outputs, 20,109,207 BTC; scale vs 2025 = 0.9450
+90%: 2025 957,910 -> today-scaled 905,189 (range 905,189-957,910)
+   @25%: move 4.14d  b10 2.93d  b100 2.81d  PQ 52.4d
+   @100%: move 1.04d  b10 0.73d  b100 0.70d  PQ 13.1d
+   tail 162,753,558 outputs: @25% 745d, @100% 186d, batched100 @25% 506d
+98%: 2025 6,852,036 -> today-scaled 6,474,912 (range 6,474,912-6,852,036)
+   @25%: move 29.65d  b10 20.99d  b100 20.12d  PQ 374.9d
+   @100%: move 7.41d  b10 5.25d  b100 5.03d  PQ 93.7d
+   tail 157,183,835 outputs: @25% 720d, @100% 180d, batched100 @25% 488d
+
+exposed: 100,367,587 outputs (61.3%), 7,164,754 BTC (35.6%)
+p2pk 44,972 outputs / 1,714,619 BTC; bare multisig 2,618,474 / 68.36 BTC
